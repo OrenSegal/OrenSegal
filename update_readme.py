@@ -14,7 +14,7 @@ START, END = "<!-- recent starts -->", "<!-- recent ends -->"
 
 
 def gh(*args: str):
-    return json.loads(subprocess.run(["gh", "api", *args], check=True, capture_output=True, text=True).stdout)
+    return json.loads(subprocess.run(["gh", "api", *args], check=True, capture_output=True, text=True, timeout=30).stdout)
 
 
 def releases(limit: int = 5):
@@ -29,11 +29,12 @@ def releases(limit: int = 5):
     return sorted(found, reverse=True)[:limit]
 
 
-
 def main() -> None:
     lines = ["**Releases**", ""] + [f"- {link} ({date})" for date, link in releases()]
     block = START + "\n" + "\n".join(lines) + "\n" + END
     text = README.read_text(encoding="utf-8")
+    if START not in text or END not in text:
+        raise SystemExit("README.md is missing the recent-block markers")
     README.write_text(re.sub(re.escape(START) + ".*" + re.escape(END), block, text, flags=re.S), encoding="utf-8")
 
 
