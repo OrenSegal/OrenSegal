@@ -34,11 +34,11 @@ Intervals, sample sizes and limitations are in each repo's README.
 <!-- recent starts -->
 **Releases**
 
+- [rootcause v0.5.0](https://github.com/OrenSegal/rootcause/releases/tag/v0.5.0) (2026-12-17)
+- [litmus v0.5.0](https://github.com/OrenSegal/litmus/releases/tag/v0.5.0) (2026-12-17)
+- [litmus v0.4.0](https://github.com/OrenSegal/litmus/releases/tag/v0.4.0) (2026-12-17)
 - [sous v0.4.0](https://github.com/OrenSegal/sous/releases/tag/v0.4.0) (2026-11-02)
 - [signal-skills v1.0.2](https://github.com/OrenSegal/signal-skills/releases/tag/v1.0.2) (2026-11-02)
-- [signal-scout v1.7.0](https://github.com/OrenSegal/signal-scout/releases/tag/v1.7.0) (2026-11-02)
-- [rootcause v0.2.0](https://github.com/OrenSegal/rootcause/releases/tag/v0.2.0) (2026-11-02)
-- [llm-gateway-kit v0.2.0](https://github.com/OrenSegal/llm-gateway-kit/releases/tag/v0.2.0) (2026-11-02)
 <!-- recent ends -->
 
 Brooklyn, NY · Open to applied AI engineering roles · [Portfolio](https://orensegal.github.io) · [LinkedIn](https://www.linkedin.com/in/oren-segal) · [orenssegal@gmail.com](mailto:orenssegal@gmail.com)
